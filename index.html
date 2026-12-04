@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meet your little water spirit. A playful, private, offline-first hydration journal. Every drop brings life.">
+  <meta name="theme-color" content="#151126">
+  <title>HydroGhost — Every Drop Brings Life</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#log-title">Skip to water logging</a>
+  <div class="container">
+    <header class="site-header">
+      <div class="brand"><img src="icon.svg" alt="" width="40" height="40"><div><h1>Hydro<span>Ghost</span></h1><p>EVERY DROP BRINGS LIFE</p></div></div>
+      <span class="privacy-pill"><i aria-hidden="true"></i><span id="local-status">On your device</span></span>
+    </header>
+    <main class="main-area">
+      <section class="hero-panel panel" aria-labelledby="hero-title">
+        <div class="hero-heading"><span class="eyebrow">A SMALL, EVERYDAY KIND OF MAGIC</span><span class="chapter">01 / YOUR SPIRIT</span></div>
+        <h2 id="hero-title">A little water.<br><em>A little wonder.</em></h2>
+        <section class="ghost-container" aria-label="Ghost progress indicator">
+          <div class="ghost-visualizer" aria-hidden="true">
+            <div class="magic-ring ring-one"></div><div class="magic-ring ring-two"></div>
+            <div class="moon"></div><div class="moonbeam"></div>
+            <span class="spark spark-one">✦</span><span class="spark spark-two">✧</span><span class="spark spark-three">✦</span><span class="spark spark-four">·</span>
+            <div class="ghost-shadow"></div>
+            <div class="ghost-body neutral">
+              <svg class="ghost-art" viewBox="0 0 160 170">
+                <defs><linearGradient id="spirit-fill" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#fff"/><stop offset=".58" stop-color="#e5faff"/><stop offset="1" stop-color="#8edce9"/></linearGradient><linearGradient id="spirit-edge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#6fa9d0"/></linearGradient></defs>
+                <path class="ghost-wing left-wing" d="M35 83Q2 83 12 109Q25 115 42 100" fill="#c8edf5"/>
+                <path class="ghost-wing right-wing" d="M124 81Q155 83 149 107Q135 115 119 100" fill="#c8edf5"/>
+                <path d="M29 74C29 8 126 6 130 72L138 134Q130 151 114 136Q102 154 86 140Q72 156 58 141Q44 154 27 143Q20 138 23 127Z" fill="url(#spirit-fill)" stroke="url(#spirit-edge)" stroke-width="2"/>
+                <path d="M42 57Q48 31 73 30" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".72"/>
+                <ellipse class="eye" cx="59" cy="81" rx="7" ry="10" fill="#242347"/><ellipse class="eye" cx="103" cy="81" rx="7" ry="10" fill="#242347"/>
+                <circle cx="61" cy="78" r="2" fill="white"/><circle cx="105" cy="78" r="2" fill="white"/>
+                <ellipse cx="43" cy="96" rx="9" ry="5" fill="#eda9ca" opacity=".65"/><ellipse cx="119" cy="96" rx="9" ry="5" fill="#eda9ca" opacity=".65"/>
+                <path class="ghost-mouth" d="M74 100Q81 108 89 100" stroke="#373352" stroke-width="3" stroke-linecap="round" fill="none"/>
+                <path class="heart" d="M80 129l-8-8c-8-7 4-15 8-6 5-9 17-1 8 6z" fill="#4fb9d8"/>
+                <path class="spirit-crown" d="M58 25l3-16 18 9L96 4l10 17" fill="none" stroke="#ffd186" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="potion"><span class="potion-cork"></span><span class="potion-neck"></span><span class="potion-bottle"><i></i></span><span class="potion-star">✦</span></div>
+            <div class="pumpkin"><i></i><span>✧</span></div>
+            <span class="orbit-label">a friend, not a streak</span>
+          </div>
+          <div class="spirit-label"><span class="spirit-dot" aria-hidden="true"></span><strong id="ghost-state">Moonlit friend</strong><span class="spirit-name">MISO</span></div>
+          <p id="ghost-caption" class="ghost-caption">Miso is happy you’re here. Make yourself at home.</p>
+        </section>
+        <section class="progress-section" aria-labelledby="progress-title">
+          <div class="progress-info"><h3 id="progress-title">Today's glow</h3><span id="progress-text" class="progress-text">0/8 cups (0%)</span></div>
+          <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-labelledby="progress-title"><div class="progress-fill"></div></div>
+          <p id="progress-note">One collectible per day. Your pace, your goal. No streaks to lose.</p>
+        </section>
+      </section>
+      <section class="tracker-panel panel" aria-labelledby="log-title">
+        <div class="section-top"><span class="eyebrow">THE LITTLE THINGS COUNT</span><span id="today-label" class="date-label"></span></div>
+        <h2 id="log-title" tabindex="-1">Log a drink</h2>
+        <p class="section-description">Already had some water? Leave a little drop here.</p>
+        <section class="quick-add" aria-label="Quick water amounts">
+          <button class="quick-btn" data-amount="1" type="button" aria-label="Add 1 cup of water"><span class="cup-icon cup-small" aria-hidden="true"><i></i></span><strong>1 cup</strong><small>250 mL</small></button>
+          <button class="quick-btn" data-amount="2" type="button" aria-label="Add 2 cups of water"><span class="cup-icon cup-medium" aria-hidden="true"><i></i></span><strong>2 cups</strong><small>500 mL</small></button>
+          <button class="quick-btn" data-amount="3" type="button" aria-label="Add 3 cups of water"><span class="cup-icon cup-large" aria-hidden="true"><i></i></span><strong>3 cups</strong><small>750 mL</small></button>
+        </section>
+        <section class="custom-add-section" aria-labelledby="custom-title">
+          <label id="custom-title" for="custom-input">Or choose an amount <span>in cups</span></label>
+          <div class="custom-add"><input type="number" id="custom-input" placeholder="e.g. 0.5" min="0.1" max="50" step="0.1" inputmode="decimal" aria-label="Custom water amount in cups"><button id="custom-btn" class="custom-btn" type="button" disabled><span aria-hidden="true">+</span> Add water</button></div>
+        </section>
+        <div class="undo-section"><button id="undo-btn" class="undo-btn" type="button" disabled><span aria-hidden="true">↶</span> Undo last entry</button><span class="unit-note">1 cup = 250 mL</span></div>
+        <p id="feedback" class="feedback" role="status" aria-live="polite" aria-atomic="true">Only on this device. No account. No pressure.</p>
+        <section class="goal-section" aria-labelledby="goal-title">
+          <div><h3 id="goal-title">Your daily goal</h3><p>Personal, never prescribed.</p></div>
+          <div class="goal-input"><input type="number" id="goal-input" min="1" max="50" step="1" value="8" aria-label="Daily water goal in cups"><span>cups</span><button id="goal-btn" type="button" aria-label="Set or update daily goal">Save</button></div>
+          <p class="goal-disclaimer">8 cups is an editable starting value, not a health recommendation. Choose what is appropriate for you.</p>
+        </section>
+      </section>
+      <section class="history-section panel" aria-labelledby="history-title">
+        <div class="section-top"><span class="eyebrow">YOUR DAILY CHAPTER</span><span id="history-count" class="count-label">0 entries</span></div>
+        <h2 id="history-title">Today's little drops</h2>
+        <div class="history-list" role="list" aria-label="Water intake history"><p class="empty-history">A fresh page for today. Your first drink will appear here.</p></div>
+      </section>
+      <section class="relic-cabinet panel" aria-labelledby="relic-title">
+        <div class="section-top"><span class="eyebrow">A CABINET OF WONDERS</span><span id="relic-count" class="count-label">0 collected</span></div>
+        <h2 id="relic-title">Little spirits, big memories</h2>
+        <div class="relic-grid" aria-label="Collection of unlocked ghosts"></div>
+        <p class="collection-note">One spirit per goal-day. Earned friends stay, even if you undo.</p>
+      </section>
+    </main>
+    <footer><span>Made of water, wonder & a little code.</span><span>Local-only · Offline-ready after first visit · MIT</span><p>A playful journal, not medical advice. Never drink extra water for a reward.</p></footer>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

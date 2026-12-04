@@ -1,0 +1,11 @@
+{
+  "name": "HydroGhost — Every Drop Brings Life",
+  "short_name": "HydroGhost",
+  "description": "A private, offline-first water journal with a little ghost companion.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#141020",
+  "theme_color": "#151126",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
